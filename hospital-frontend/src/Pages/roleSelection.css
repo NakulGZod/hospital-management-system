@@ -1,0 +1,29 @@
+.role-container {
+  height: 100vh;
+  background: linear-gradient(to right, #0f2027, #203a43);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: white;
+}
+
+.role-buttons {
+  display: flex;
+  gap: 30px;
+  margin-top: 30px;
+}
+
+.role-buttons button {
+  padding: 15px 40px;
+  font-size: 18px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  background: #4dd0e1;
+  color: black;
+}
+
+.role-buttons button:hover {
+  background: #26c6da;
+}

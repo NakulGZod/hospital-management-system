@@ -1,0 +1,97 @@
+.doctor-dashboard {
+  min-height: 100vh;
+  background: linear-gradient(to right, #0b1c26, #102a3a, #133d4f);
+  color: white;
+  padding: 40px;
+  font-family: Arial, sans-serif;
+}
+
+/* Header */
+.doctor-header {
+  margin-bottom: 30px;
+}
+
+.doctor-header h2 {
+  margin-bottom: 5px;
+}
+
+.doctor-header p {
+  color: #b0bec5;
+}
+
+/* Appointment list */
+.appointment-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+/* Appointment card */
+.doctor-card {
+  background: #122b3a;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.6);
+  border-left: 5px solid #4dd0e1;
+}
+
+.doctor-card p {
+  margin-bottom: 6px;
+}
+
+.doctor-card span {
+  font-size: 14px;
+  color: #cfd8dc;
+}
+
+/* Buttons */
+.button-group {
+  margin-top: 15px;
+  display: flex;
+  gap: 10px;
+}
+
+.accept-btn {
+  flex: 1;
+  padding: 8px;
+  background: #4caf50;
+  border: none;
+  border-radius: 6px;
+  color: white;
+  cursor: pointer;
+}
+
+.accept-btn:hover {
+  background: #43a047;
+}
+
+.reject-btn {
+  flex: 1;
+  padding: 8px;
+  background: #e53935;
+  border: none;
+  border-radius: 6px;
+  color: white;
+  cursor: pointer;
+}
+
+.reject-btn:hover {
+  background: #d32f2f;
+}
+
+/* Status badges */
+.status {
+  font-weight: bold;
+}
+
+.status.accepted {
+  color: #4caf50;
+}
+
+.status.rejected {
+  color: #e53935;
+}
+
+.status.pending {
+  color: #ffca28;
+}

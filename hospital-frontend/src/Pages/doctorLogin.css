@@ -1,0 +1,78 @@
+/* Full screen background */
+.doctor-login-container {
+  height: 100vh;
+  width: 100vw;
+  background-image: url("https://images.unsplash.com/photo-1606813907291-d86efa9b94db");
+  background-size: cover;
+  background-position: center;
+  position: relative;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Dark overlay */
+.doctor-login-container::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 40, 60, 0.75);
+}
+
+/* Login Card */
+.doctor-login-card {
+  position: relative;
+  z-index: 1;
+  width: 420px;
+  padding: 35px;
+  background: #0b1c26;
+  border-radius: 12px;
+  box-shadow: 0 20px 45px rgba(0, 0, 0, 0.8);
+  color: white;
+}
+
+/* Heading */
+.doctor-login-card h2 {
+  text-align: center;
+  margin-bottom: 10px;
+  color: #4dd0e1;
+}
+
+/* Subtitle */
+.doctor-login-card p {
+  text-align: center;
+  margin-bottom: 25px;
+  color: #b0bec5;
+}
+
+/* Inputs */
+.doctor-login-card input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border-radius: 6px;
+  border: none;
+  background: #122b3a;
+  color: white;
+}
+
+.doctor-login-card input::placeholder {
+  color: #90a4ae;
+}
+
+/* Button */
+.doctor-login-card button {
+  width: 100%;
+  padding: 12px;
+  background: #4dd0e1;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  color: black;
+  cursor: pointer;
+}
+
+.doctor-login-card button:hover {
+  background: #26c6da;
+}
